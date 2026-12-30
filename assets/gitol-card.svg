@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300" role="img" aria-labelledby="gitol-title gitol-desc">
+  <title id="gitol-title">GitOL — Your Git, your cloud.</title>
+  <desc id="gitol-desc">Featured project card: GitOL, a single-binary self-hosted Git service in Go that stores repositories on your own WebDAV or S3 storage with no database. Version v0.0.1, MIT licensed.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12223F"/>
+      <stop offset="1" stop-color="#0B1730"/>
+    </linearGradient>
+    <radialGradient id="blueglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#66B8FF" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#66B8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pinkglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF8FAE" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF8FAE" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .font { font-family: "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .script { font-family: "Caveat", "Segoe Script", "Bradley Hand", cursive; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .chip { font-size: 12px; font-weight: 700; fill: #DCE9FF; }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="852" height="292" rx="26" fill="url(#panel)" stroke="#22355A" stroke-width="2"/>
+  <circle cx="850" cy="10" r="220" fill="url(#blueglow)"/>
+  <circle cx="20" cy="300" r="180" fill="url(#pinkglow)"/>
+
+  <text x="40" y="60" class="font" font-size="12" font-weight="700" letter-spacing="2.4" fill="#7CC4FF">— OPEN SOURCE · MIT</text>
+  <text x="38" y="124" class="font" font-size="56" font-weight="800" letter-spacing="-1" fill="#FFFFFF">GitOL</text>
+  <text x="206" y="120" class="script" font-size="31" font-weight="600" fill="#FF8FAE">Your Git, your cloud.</text>
+  <text x="40" y="164" class="font" font-size="14.5" fill="#C7D6EE">Self-hosted Git hosting on top of your own WebDAV or S3.</text>
+  <text x="40" y="188" class="font" font-size="14.5" fill="#C7D6EE">Single Go binary · no database · web UI + Git Smart HTTP.</text>
+
+  <g class="font">
+    <rect x="40" y="214" width="68" height="28" rx="14" fill="#1D3358" stroke="#2C4A78" stroke-width="1.5"/>
+    <text x="74" y="233" class="chip" text-anchor="middle" fill="#8FD3FF">v0.0.1</text>
+    <rect x="116" y="214" width="48" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#2C4468" stroke-width="1.5"/>
+    <text x="140" y="233" class="chip" text-anchor="middle">Go</text>
+    <rect x="172" y="214" width="80" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#2C4468" stroke-width="1.5"/>
+    <text x="212" y="233" class="chip" text-anchor="middle">WebDAV</text>
+    <rect x="260" y="214" width="44" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#2C4468" stroke-width="1.5"/>
+    <text x="282" y="233" class="chip" text-anchor="middle">S3</text>
+    <rect x="312" y="214" width="50" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.07" stroke="#2C4468" stroke-width="1.5"/>
+    <text x="337" y="233" class="chip" text-anchor="middle">MIT</text>
+  </g>
+  <text x="40" y="268" class="font" font-size="12.5" fill="#8FA6C9">github.com/HinaChono/GitOL · gitol.chono.vip</text>
+
+  <!-- Terminal panel -->
+  <rect x="540" y="42" width="284" height="216" rx="18" fill="#071021" stroke="#22355A" stroke-width="1.5"/>
+  <circle cx="562" cy="64" r="5" fill="#FF6B6B"/>
+  <circle cx="580" cy="64" r="5" fill="#FFD166"/>
+  <circle cx="598" cy="64" r="5" fill="#4CD98A"/>
+  <text x="614" y="68" class="mono" font-size="11" fill="#7E93B8">gitol — quick start</text>
+  <line x1="540" y1="82" x2="824" y2="82" stroke="#1B2E4F" stroke-width="1"/>
+
+  <g class="mono" font-size="11.5" fill="#E8F2FF">
+    <text x="558" y="108"><tspan fill="#7CC4FF">$</tspan> git clone https://github.com/</text>
+    <text x="558" y="126" fill="#B9CCE8">  HinaChono/GitOL.git</text>
+    <text x="558" y="152"><tspan fill="#7CC4FF">$</tspan> cd GitOL &amp;&amp; make build</text>
+    <text x="558" y="178"><tspan fill="#7CC4FF">$</tspan> ./bin/gitol serve \</text>
+    <text x="558" y="196" fill="#B9CCE8">    --config gitol.toml</text>
+  </g>
+
+  <!-- Git branch motif -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M566 244c0-12 10-14 24-14s28-2 28-16" stroke="#8FD3FF" stroke-width="3"/>
+    <path d="M566 234v-4" stroke="#8FD3FF" stroke-width="3"/>
+    <circle cx="566" cy="236" r="6" fill="#8FD3FF"/>
+    <circle cx="618" cy="208" r="6" fill="#FF8FAE"/>
+  </g>
+  <text x="640" y="242" class="font" font-size="12" fill="#8FA6C9">clone · push · snapshots · restore</text>
+</svg>
