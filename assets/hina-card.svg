@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="430" viewBox="0 0 860 430" role="img" aria-labelledby="hina-title hina-desc">
+  <title id="hina-title">蝶野雏 / Hina Chono — character card</title>
+  <desc id="hina-desc">Character profile card for Hina Chono from Blue Box: Sakuei High rhythmic gymnastics club, birthday March 2, blood type B, height 150cm+, likes candy apples and taiyaki, viewing fee 2000 yen, national junior high 4th place, Inter-High 3rd place.</desc>
+  <defs>
+    <radialGradient id="pinkglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE7EE" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFE7EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FD3FF"/>
+      <stop offset="1" stop-color="#0A6BE0"/>
+    </linearGradient>
+    <style>
+      .font { font-family: "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .label { font-size: 11.5px; font-weight: 600; fill: #5B6E8C; }
+      .value { font-size: 16.5px; font-weight: 700; fill: #14243F; }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="844" height="414" rx="28" fill="#FFFFFF" stroke="#DCE9FB" stroke-width="2"/>
+  <circle cx="818" cy="42" r="150" fill="url(#pinkglow)"/>
+
+  <!-- Original abstract portrait: sky-blue circle, pink twin buns, school-blue collar -->
+  <g>
+    <circle cx="104" cy="96" r="56" fill="url(#box)"/>
+    <circle cx="104" cy="98" r="24" fill="#FFE6DA"/>
+    <path d="M74 100c0-22 13-36 30-36s30 14 30 36c-6-12-16-16-30-16s-24 4-30 16z" fill="#F27E9D"/>
+    <circle cx="72" cy="112" r="13" fill="#F27E9D"/>
+    <circle cx="136" cy="112" r="13" fill="#F27E9D"/>
+    <circle cx="95" cy="103" r="2.6" fill="#14243F"/>
+    <circle cx="113" cy="103" r="2.6" fill="#14243F"/>
+    <path d="M96 113q8 7 16 0" fill="none" stroke="#14243F" stroke-width="2" stroke-linecap="round"/>
+    <path d="M86 126l18 12 18-12 8 26H78z" fill="#FFFFFF" opacity="0.92"/>
+    <path d="M100 132l4 6 4-6" fill="none" stroke="#F27E9D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <text x="40" y="200" class="font" font-size="34" font-weight="800" fill="#14243F">蝶野 雛</text>
+  <text x="40" y="228" class="font" font-size="14.5" fill="#5B6E8C">ちょうの ひな · Hina Chono</text>
+
+  <rect x="40" y="244" width="150" height="28" rx="14" fill="#E3F1FF"/>
+  <text x="115" y="263" class="font" font-size="13" font-weight="700" text-anchor="middle" fill="#0A6BE0">CV 鬼頭明里</text>
+  <rect x="40" y="282" width="128" height="28" rx="14" fill="#E3F1FF"/>
+  <text x="104" y="301" class="font" font-size="13" font-weight="700" text-anchor="middle" fill="#0A6BE0">新体操部エース</text>
+  <rect x="176" y="282" width="92" height="28" rx="14" fill="#FFE7EE"/>
+  <text x="222" y="301" class="font" font-size="13" font-weight="700" text-anchor="middle" fill="#A82C54">栄明高校</text>
+
+  <rect x="40" y="326" width="238" height="62" rx="16" fill="#FFE7EE"/>
+  <rect x="40" y="326" width="5" height="62" rx="2.5" fill="#F27E9D"/>
+  <text x="58" y="353" class="font" font-size="16" font-weight="700" fill="#14243F">「何見てんの？2000円」</text>
+  <text x="58" y="374" class="font" font-size="11.5" fill="#5B6E8C">—— 蝶野雏大人 / the great Hina Chono</text>
+
+  <text x="312" y="72" class="font label">生日 · Birthday</text>
+  <text x="312" y="98" class="font value">3 月 2 日</text>
+  <text x="574" y="72" class="font label">血液型 · Blood type</text>
+  <text x="574" y="98" class="font value">B 型</text>
+
+  <text x="312" y="142" class="font label">身高 · Height</text>
+  <text x="312" y="168" class="font value">150cm+</text>
+  <text x="574" y="142" class="font label">学校・社团 · School &amp; club</text>
+  <text x="574" y="168" class="font value">栄明高校 新体操部</text>
+
+  <text x="312" y="212" class="font label">喜欢的东西 · Likes</text>
+  <text x="312" y="238" class="font value">苹果糖・鲷鱼烧</text>
+  <text x="574" y="212" class="font label">観覧料 · Viewing fee</text>
+  <text x="574" y="238" class="font value" fill="#C63E69">¥2,000</text>
+
+  <line x1="312" y1="260" x2="812" y2="260" stroke="#E3EDF9" stroke-width="1.5"/>
+
+  <g class="font">
+    <rect x="312" y="276" width="156" height="66" rx="16" fill="#F6FAFF" stroke="#E3EDF9" stroke-width="1.5"/>
+    <text x="390" y="309" text-anchor="middle" font-size="25" font-weight="800" fill="#0A6BE0">4<tspan font-size="14"> 位</tspan></text>
+    <text x="390" y="328" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5B6E8C">全国中学大会</text>
+
+    <rect x="482" y="276" width="156" height="66" rx="16" fill="#F6FAFF" stroke="#E3EDF9" stroke-width="1.5"/>
+    <text x="560" y="309" text-anchor="middle" font-size="25" font-weight="800" fill="#0A6BE0">3<tspan font-size="14"> 位</tspan></text>
+    <text x="560" y="328" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5B6E8C">インターハイ</text>
+
+    <rect x="652" y="276" width="160" height="66" rx="16" fill="#F6FAFF" stroke="#E3EDF9" stroke-width="1.5"/>
+    <text x="732" y="309" text-anchor="middle" font-size="25" font-weight="800" fill="#0A6BE0">¥2,000</text>
+    <text x="732" y="328" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5B6E8C">観覧料の相場</text>
+  </g>
+
+  <text x="312" y="380" class="font" font-size="13.5" fill="#5B6E8C">栄明高校新体操部の期待の星。明るくおちゃめで、人一倍ストイック。</text>
+  <text x="312" y="402" class="font" font-size="12" fill="#7D8FAD">Fan-made character card · Blue Box (アオのハコ) · CV: 鬼頭明里</text>
+</svg>
