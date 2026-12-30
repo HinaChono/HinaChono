@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">HinaChono — 蝶野雏 / Hina Chono</title>
+  <desc id="banner-desc">Personal homepage banner: a sky-blue box, a pink ribbon and drifting petals beside the name HinaChono and the tagline 把努力藏进笑容里，把代码装进蓝箱子。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6FAFF"/>
+      <stop offset="1" stop-color="#EAF4FF"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8FD3FF"/>
+      <stop offset="1" stop-color="#0A6BE0"/>
+    </linearGradient>
+    <radialGradient id="pinkglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE7EE" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFE7EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8FD3FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8FD3FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.5" fill="#14243F" opacity="0.08"/>
+    </pattern>
+    <style>
+      .font { font-family: "Segoe UI", "PingFang SC", "Hiragino Sans", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+      .script { font-family: "Caveat", "Segoe Script", "Bradley Hand", cursive; }
+      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .petal { animation: drift 9s linear infinite; }
+      .float { animation: float 6s ease-in-out infinite; }
+      .ribbon { stroke-dasharray: 640; stroke-dashoffset: 640; animation: draw 2.6s ease-out 0.4s forwards; }
+      @keyframes drift {
+        0% { transform: translate(0, -20px) rotate(0deg); opacity: 0; }
+        12% { opacity: 0.85; }
+        100% { transform: translate(-48px, 440px) rotate(280deg); opacity: 0; }
+      }
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+      }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .petal, .float, .ribbon { animation: none; }
+        .ribbon { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <circle cx="30" cy="0" r="320" fill="url(#pinkglow)"/>
+  <circle cx="1120" cy="120" r="400" fill="url(#blueglow)"/>
+  <rect width="1280" height="420" fill="url(#dots)" opacity="0.55"/>
+
+  <g fill="#F27E9D" opacity="0.75">
+    <ellipse class="petal" cx="740" cy="20" rx="6" ry="4" style="animation-delay:-1s"/>
+    <ellipse class="petal" cx="820" cy="0" rx="5" ry="3.5" style="animation-delay:-4.5s"/>
+    <ellipse class="petal" cx="700" cy="40" rx="4" ry="3" style="animation-delay:-7s"/>
+    <ellipse class="petal" cx="1230" cy="30" rx="6" ry="4" style="animation-delay:-2.5s"/>
+    <ellipse class="petal" cx="850" cy="10" rx="4.5" ry="3" style="animation-delay:-6s"/>
+    <ellipse class="petal" cx="640" cy="10" rx="4" ry="3" style="animation-delay:-3.2s"/>
+    <ellipse class="petal" cx="1200" cy="60" rx="5" ry="3.5" style="animation-delay:-8s"/>
+  </g>
+
+  <text x="78" y="92" class="font" font-size="16" font-weight="700" letter-spacing="3" fill="#0A6BE0">— HINACHONO · PERSONAL SITE</text>
+  <text x="74" y="186" class="font" font-size="78" font-weight="800" letter-spacing="-2" fill="#14243F">HinaChono</text>
+  <text x="80" y="252" class="script" font-size="54" font-weight="600" fill="#F27E9D">Hina Chono</text>
+  <text x="376" y="246" class="font" font-size="24" font-weight="700" fill="#5B6E8C">蝶野雏 · ちょうの ひな</text>
+  <text x="80" y="310" class="font" font-size="26" font-weight="600" fill="#14243F">把努力藏进笑容里，把代码装进蓝箱子。</text>
+  <text x="80" y="342" class="font" font-size="15" fill="#5B6E8C">Effort tucked behind a smile, code tucked inside a blue box.</text>
+
+  <g class="font" font-size="15" font-weight="700">
+    <rect x="80" y="364" width="172" height="34" rx="17" fill="#0A6BE0"/>
+    <text x="166" y="386" text-anchor="middle" fill="#FFFFFF">hina.chono.vip</text>
+    <rect x="264" y="364" width="200" height="34" rx="17" fill="#FFFFFF" stroke="#D6E6FA" stroke-width="1.5"/>
+    <text x="364" y="386" text-anchor="middle" fill="#14243F" font-size="14">纯静态 · 三语 · 三主题</text>
+    <rect x="476" y="364" width="96" height="34" rx="17" fill="#FFE7EE"/>
+    <text x="524" y="386" text-anchor="middle" fill="#A82C54">GitOL</text>
+  </g>
+
+  <g class="float">
+    <rect x="884" y="64" width="312" height="300" rx="40" fill="url(#box)"/>
+    <rect x="898" y="78" width="284" height="272" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2"/>
+    <circle cx="1040" cy="232" r="62" fill="#FFFFFF" fill-opacity="0.16"/>
+    <circle cx="1112" cy="168" r="26" fill="#FFFFFF" fill-opacity="0.22"/>
+    <circle cx="968" cy="184" r="16" fill="#FFFFFF" fill-opacity="0.2"/>
+    <circle cx="1128" cy="280" r="10" fill="#FFE7EE" fill-opacity="0.9"/>
+    <circle cx="958" cy="286" r="7" fill="#FFE7EE" fill-opacity="0.85"/>
+    <text x="912" y="118" class="script" font-size="36" font-weight="600" fill="#FFFFFF">Blue Box</text>
+    <rect x="1088" y="90" width="88" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.2" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <text x="1132" y="109" class="mono" font-size="12" font-weight="700" text-anchor="middle" fill="#FFFFFF">No.2000</text>
+  </g>
+
+  <path class="ribbon" d="M772 344 C 832 252, 908 366, 990 296 S 1098 276, 1138 326" fill="none" stroke="#F27E9D" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="1138" cy="326" r="8" fill="#FFFFFF" stroke="#F27E9D" stroke-width="3"/>
+</svg>
